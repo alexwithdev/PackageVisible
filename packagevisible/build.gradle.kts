@@ -48,7 +48,7 @@ afterEvaluate {
     repositories {
       maven {
         name = "GitHubPackages"
-        url = uri("https://maven.pkg.github.com/alexwithdev/TestPackageVisible")
+        url = uri("https://maven.pkg.github.com/alexwithdev/PackageVisible")
         credentials {
           username = System.getenv("GITHUB_ACTOR")
             ?: project.findProperty("gpr.user") as String?
