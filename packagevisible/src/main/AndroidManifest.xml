@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+      这些 <queries> 通过 Manifest Merge 自动合并进宿主 App，
+      宿主无需手动声明任何 Intent 可见性条目。
+    -->
+    <queries>
+
+        <!-- 1-2: 桌面入口 -->
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
+        </intent>
+
+        <!-- 3-6: Web / Protocol VIEW -->
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="http" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="https" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="market" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="geo" />
+        </intent>
+
+        <!-- 7-11: 媒体查看 (MIME) -->
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:mimeType="image/*" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:mimeType="video/*" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:mimeType="audio/*" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:mimeType="application/pdf" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:mimeType="text/plain" />
+        </intent>
+
+        <!-- 12-13: 分享 -->
+        <intent>
+            <action android:name="android.intent.action.SEND" />
+            <data android:mimeType="*/*" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SEND_MULTIPLE" />
+            <data android:mimeType="*/*" />
+        </intent>
+
+        <!-- 14-16: 通讯 (SENDTO) -->
+        <intent>
+            <action android:name="android.intent.action.SENDTO" />
+            <data android:scheme="mailto" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SENDTO" />
+            <data android:scheme="smsto" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SENDTO" />
+            <data android:scheme="tel" />
+        </intent>
+
+        <!-- 17-18: 文件 / 内容选取 -->
+        <intent>
+            <action android:name="android.intent.action.GET_CONTENT" />
+            <data android:mimeType="*/*" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.OPEN_DOCUMENT" />
+            <data android:mimeType="*/*" />
+        </intent>
+
+        <!-- 19: 搜索 -->
+        <intent>
+            <action android:name="android.intent.action.WEB_SEARCH" />
+        </intent>
+
+        <!-- 20-21: 联系人 / 日历 -->
+        <intent>
+            <action android:name="android.intent.action.EDIT" />
+            <data android:mimeType="vnd.android.cursor.item/*" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.INSERT" />
+            <data android:mimeType="vnd.android.cursor.item/*" />
+        </intent>
+
+        <!-- 已知包名：Intent 查询无法覆盖的系统级 App / Provider -->
+        <!-- 系统 Provider -->
+        <package android:name="com.android.providers.downloads" />
+        <package android:name="com.android.providers.media" />
+        <package android:name="com.android.providers.contacts" />
+        <package android:name="com.android.providers.calendar" />
+        <package android:name="com.android.providers.telephony" />
+        <!-- 系统 App -->
+        <package android:name="com.android.settings" />
+        <package android:name="com.android.vending" />
+        <package android:name="com.google.android.gms" />
+        <package android:name="com.google.android.gsf" />
+        <package android:name="com.android.phone" />
+        <package android:name="com.google.android.dialer" />
+        <!-- 相机 -->
+        <package android:name="com.android.camera2" />
+        <package android:name="com.android.camera" />
+        <!-- 通讯 -->
+        <package android:name="com.android.mms" />
+        <package android:name="com.google.android.apps.messaging" />
+        <!-- 联系人 / 日历 -->
+        <package android:name="com.android.contacts" />
+        <package android:name="com.google.android.contacts" />
+        <package android:name="com.android.calendar" />
+        <package android:name="com.google.android.calendar" />
+        <!-- 相册 -->
+        <package android:name="com.android.gallery3d" />
+        <package android:name="com.google.android.apps.photos" />
+        <!-- 输入法 -->
+        <package android:name="com.google.android.inputmethod.latin" />
+        <package android:name="com.android.inputmethod.latin" />
+        <!-- 系统 UI / Launcher -->
+        <package android:name="com.android.systemui" />
+        <package android:name="com.android.launcher3" />
+        <package android:name="com.google.android.apps.nexuslauncher" />
+
+    </queries>
+
+</manifest>
